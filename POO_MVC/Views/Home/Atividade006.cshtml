@@ -1,0 +1,20 @@
+﻿@using POO_MVC.Models;
+
+@{
+    ViewData["Title"] = "Atividade006";
+    Empresa empresa = new Empresa();
+    Funcionario funcionario = new Funcionario();
+
+    funcionario.empresa = empresa;
+    funcionario.nome = "Maria";
+    funcionario.cargo = "Coordenador";
+
+    empresa.nomeEmpresa = "Bradesco";
+}
+
+<h1>Atividade006</h1>
+<p> Nome: @funcionario.nome </p>
+<p> cargo: @funcionario.cargo </p>
+<p> Empresa: @empresa.nomeEmpresa </p>
+
+

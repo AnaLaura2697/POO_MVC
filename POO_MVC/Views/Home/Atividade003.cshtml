@@ -1,0 +1,23 @@
+﻿@using POO_MVC.Models;
+
+@{
+    ViewData["Title"] = "Atividade003";
+    Aluno aluno = new Aluno();
+
+    aluno.nome = "Maria";
+    aluno.idade = 16;
+    aluno.RM = 1234;
+    aluno.curso = "Matemática";
+    aluno.CPF = "123.456.789.01";
+    aluno.serie = "2A";
+    aluno.escola = "SESI";
+}
+
+<h1> Atividade003 </h1>
+<p> Nome: @aluno.nome </p>
+<p> Idade: @aluno.idade</p>
+<p> RM @aluno.RM</p>
+<p> Curso: @aluno.curso </p>
+<p> CPF: @aluno.CPF </p>
+<p> Serie @aluno.serie</p>
+<p> Escola @aluno.escola</p>
